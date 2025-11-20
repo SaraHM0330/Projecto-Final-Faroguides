@@ -1,0 +1,95 @@
+/* ===== FOOTER FAROGUIDES (aislado) ===== */
+
+
+.fg-footer{
+  background:#0F1A33; 
+  color:#C7CFDA;
+}
+
+.fg-footer__wrap{
+  max-width:1200px;
+  margin:0 auto;
+  padding:56px 24px 28px;
+  display:grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap:28px 40px;
+}
+
+/* Marca */
+.fg-footer__brand{}
+.fg-footer__logo-link{ display:inline-flex; align-items:center; }
+.fg-footer__logo-img{
+  height:38px; width:auto; object-fit:contain; display:block;
+}
+.fg-footer__tagline{
+  margin:16px 0 18px;
+  font:500 14px "Poppins",system-ui,sans-serif;
+  color:#9AA6B2;
+  line-height:1.6;
+}
+
+/* Socials (círculos) */
+.fg-footer__socials{ display:flex; gap:12px; }
+.fg-footer__social{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:36px; height:36px; border-radius:50%;
+  background:#162241; color:#ffffff; text-decoration:none;
+  font:700 12px "Poppins",system-ui,sans-serif;
+  transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  box-shadow:0 6px 16px rgba(0,0,0,.25);
+}
+.fg-footer__social:hover{
+  background:#307EFF; /* azul */
+  transform:translateY(-2px);
+  box-shadow:0 10px 22px rgba(0,0,0,.28);
+}
+
+
+.fg-footer__heading{
+  margin:6px 0 14px;
+  font:700 16px "Poppins",system-ui,sans-serif;
+  color:#FFFFFF;
+}
+.fg-footer__list{ list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.fg-footer__link{
+  color:#C7CFDA; text-decoration:none;
+  font:500 14px "Poppins",system-ui,sans-serif;
+  transition:color .2s ease;
+}
+.fg-footer__link:hover{ color:#F7CE52; }
+
+/* Línea inferior */
+.fg-footer__bottom{
+  border-top:1px solid rgba(255,255,255,.06);
+  margin-top:28px;
+  padding:18px 24px 30px;
+  display:flex; align-items:center; justify-content:space-between;
+  max-width:1200px; margin-left:auto; margin-right:auto;
+}
+.fg-footer__copy{
+  margin:0;
+  font:500 13px "Poppins",system-ui,sans-serif;
+  color:#9AA6B2;
+}
+.fg-footer__legal{ display:flex; align-items:center; gap:10px; }
+.fg-footer__legal-link{
+  color:#C7CFDA; text-decoration:none;
+  font:600 13px "Poppins",system-ui,sans-serif;
+}
+.fg-footer__legal-link:hover{ color:#307EFF; }
+.fg-footer__sep{ color:#5E6B7E; }
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .fg-footer__wrap{
+    grid-template-columns: 1fr 1fr;
+    gap:28px 24px;
+  }
+}
+@media (max-width:640px){
+  .fg-footer__wrap{ grid-template-columns: 1fr; }
+  .fg-footer__bottom{
+    flex-direction:column; gap:10px; text-align:center;
+  }
+  .fg-footer__legal{ gap:8px; }
+}

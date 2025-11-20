@@ -1,0 +1,199 @@
+/* ===== YOUR LOCAL ALLY (aislado) ===== */
+.fg-ally{
+  background:#FFFFFF;
+  color:#191F38;
+}
+
+.fg-ally__wrap{
+  max-width:1200px;
+  margin:0 auto;
+  padding:80px 40px;
+  display:grid;
+  grid-template-columns: 1.1fr 1fr;   
+  gap:60px;
+  align-items:center;
+}
+
+/* ----- Media izquierda ----- */
+.fg-ally__media{ display:flex; justify-content:flex-start; }
+
+.fg-ally__frame{
+  width:100%;
+  max-width:620px;
+  aspect-ratio: 4 / 3;              
+  border-radius:8px;
+  overflow:hidden;
+  background:#aeb8c4;               
+  box-shadow:0 12px 28px rgba(0,0,0,.12);
+}
+
+.fg-ally__img{
+  width:100%;
+  height:100%;
+  object-fit:cover;                  
+  object-position:center;
+  display:block;
+}
+
+/* ----- Texto derecha ----- */
+.fg-ally__content{ display:grid; gap:16px; }
+
+.fg-ally__title{
+  margin:0;
+  font-family:"Poppins",system-ui,sans-serif;
+  font-weight:800;
+  line-height:1.1;
+  font-size:44px;
+  color:#191F38;                     
+}
+
+.fg-ally__subtitle{
+  margin:6px 0 0;
+  font-family:"Poppins",system-ui,sans-serif;
+  font-weight:700;
+  font-size:20px;
+  color:#191F38;
+}
+
+.fg-ally__desc{
+  margin:0;
+  max-width:52ch;
+  font-family:"Poppins",system-ui,sans-serif;
+  font-weight:500;
+  line-height:1.6;
+  color:rgba(25,31,56,.8);
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .fg-ally__wrap{
+    grid-template-columns:1fr;
+    gap:28px;
+    padding:60px 24px;
+  }
+  .fg-ally__media{ justify-content:center; }
+  .fg-ally__frame{ max-width:720px; aspect-ratio: 4 / 3; }
+  .fg-ally__content{ text-align:center; justify-items:center; }
+  .fg-ally__title{ font-size:38px; }
+}
+
+@media (max-width:560px){
+  .fg-ally__wrap{ padding:36px 18px 48px; }
+  .fg-ally__title{ font-size:32px; }
+  .fg-ally__subtitle{ font-size:18px; }
+  .fg-ally__desc{ font-size:15px; }
+  .fg-ally__frame{ border-radius:6px; }
+}
+
+/* ===== FAROPASS  ===== */
+.fg-faropass{
+  background:#191F38;
+  color:#fff;
+  overflow:hidden; 
+}
+
+.fg-faropass__wrap{
+  
+  max-width:1200px;
+  margin:0 auto;
+  padding:0px 40px;
+  display:grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items:center;
+  gap:60px;
+}
+
+/* ----- Columna izquierda (texto) ----- */
+.fg-faropass__content{ display:grid; gap:22px; }
+
+.fg-faropass__title{
+  font-family:"Poppins",system-ui,sans-serif;
+  font-weight:800;
+  line-height:1.05;
+  letter-spacing:.5px;
+  color:#307EFF;
+  font-size:68px;
+  margin:0;
+}
+
+.fg-faropass__desc{
+  max-width:52ch;
+  color:rgba(240,240,240,.75);
+  font-family:"Poppins",system-ui,sans-serif;
+  font-weight:500;
+  line-height:1.55;
+  margin:0;
+}
+
+
+.fg-faropass__cta{
+  display:inline-flex;          
+  align-items:center;
+  justify-content:center;
+  width:auto !important;         
+  max-width:max-content;
+  white-space:nowrap;
+  margin-top:20px;
+  padding:12px 28px;
+  border:none;
+  border-radius:999px;
+  background:#F7CE52;
+  color:#191F38;
+  font:700 16px "Poppins",system-ui,sans-serif;
+  letter-spacing:.2px;
+  text-decoration:none;
+  cursor:pointer;
+  transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  box-shadow:0 8px 22px rgba(247,206,82,.28);
+}
+.fg-faropass__cta:hover{
+  background:#398006;
+  color:#fff;
+  transform:translateY(-2px);
+  box-shadow:0 12px 26px rgba(57,128,6,.28);
+}
+
+/* ----- Columna derecha (media) ----- */
+.fg-faropass__media{
+  position:relative;
+  display:flex;
+  justify-content:flex-end;   
+  align-items:flex-start;
+  
+  transform: translateX(max(0px, calc((100vw - 1200px)/2)));
+}
+
+
+.fg-faropass__img{
+  display:block;
+  width:min(680px, 48vw);    
+  height:700PX;                
+  object-fit:cover;           
+  box-shadow:0 20px 38px rgba(0,0,0,.28);
+  background:#aeb8c4;         
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .fg-faropass__wrap{
+    grid-template-columns:1fr;
+    padding:60px 24px;
+    gap:30px;
+  }
+  .fg-faropass__content{ order:1; }
+  .fg-faropass__media{
+    order:2;
+    transform:none;           
+    justify-content:center;
+  }
+  .fg-faropass__img{ width:min(520px, 82vw); }
+  .fg-faropass__title{ font-size:54px; }
+}
+
+@media (max-width:560px){
+  .fg-faropass__wrap{ padding:36px 18px 50px; }
+  .fg-faropass__title{ font-size:40px; }
+  .fg-faropass__desc{ font-size:15px; }
+  .fg-faropass__cta{ padding:10px 22px; font-size:15px; }
+  .fg-faropass__img{ width:92vw; border-top-left-radius:28px; }
+}

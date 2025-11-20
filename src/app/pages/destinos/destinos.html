@@ -1,0 +1,562 @@
+<app-menu></app-menu>
+
+<!-- SECCIÓN GO THROUGH DESTINATIONS -->
+<section class="fg-dests">
+  <div class="fg-dests__wrap">
+    <!-- Izquierda: texto -->
+    <div class="fg-dests__content">
+      <h2 class="fg-dests__title">GO THROUGH OUR<br>DESTINATIONS</h2>
+      <p class="fg-dests__subtitle">
+        Explore the destinations that are part of the Faroguides route.
+      </p>
+    </div>
+
+    <!-- Derecha: imagen -->
+    <div class="fg-dests__media">
+      <div class="fg-dests__frame">
+        <img
+          src="junin1.png"
+          alt="FAROguides destinations"
+          class="fg-dests__img"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DETALLES DE LOS 4 DESTINOS -->
+<main class="locationpro-all">
+  <!-- ================== 1. PUEBLITO PAISA ================== -->
+  <section class="locationpro-page" id="loc-pueblito-paisa">
+    <!-- HERO / MAP + FOTO -->
+    <section class="locationpro-hero">
+      <header class="locationpro-hero-header">
+        <h1 class="locationpro-title">Pueblito Paisa</h1>
+        <p class="locationpro-description">
+          Pueblito Paisa is a replica of a traditional Antioquian town, perched
+          on top of Cerro Nutibara. From here you get one of the best panoramic
+          views of Medellín, mixing culture, gastronomy and history in a single
+          stop.
+        </p>
+      </header>
+
+      <div class="locationpro-hero-media">
+        <!-- Mapa -->
+        <div class="locationpro-map">
+          <iframe
+            class="locationpro-map-frame"
+            src="https://www.google.com/maps?q=pueblito+paisa+cerro+nutibara+medellin&output=embed"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <!-- Foto principal -->
+        <figure class="locationpro-photo">
+          <img
+            src="Pueblito-Paisa-Medellin.jpg"
+            alt="Panoramic view of Pueblito Paisa"
+            class="locationpro-photo-img"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <!-- QUÉ HACER + PARTNERS -->
+    <section class="locationpro-main">
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle">What to do?</h2>
+        <ul class="locationpro-list">
+          <li>Walk through the central plaza and the colorful houses.</li>
+          <li>Enjoy typical Antioquian food in local restaurants.</li>
+          <li>Visit the small museum and learn about the region history.</li>
+          <li>Take panoramic photos of Medellín from the viewpoints.</li>
+          <li>Buy local crafts and souvenirs from artisans.</li>
+          <li>Tour the Carlos Vieco Theater</li>
+        </ul>
+      </div>
+
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle locationpro-subtitle--center">
+          Partners FAROguides
+        </h2>
+
+        <!-- SLIDER 1 -->
+        <section class="locationpro-slider" data-locationpro-slider>
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--prev"
+            data-locationpro-prev
+          >
+            &larr;
+          </button>
+
+          <div class="locationpro-slider-window">
+            <div class="locationpro-slider-track">
+              <!-- Slide 1 -->
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Mirador Paisa"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Mirador Paisa</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <!-- Slide 2 -->
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Restaurant Cacique Nutibara"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">
+                  Restaurant Cacique Nutibara
+                </h3>
+                <div class="locationpro-stars">★★★★☆</div>
+              </article>
+
+              <!-- Slide 3 -->
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Café La Casita"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Café La Casita</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <!-- Slide 4 -->
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Helados del Cerro"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Helados del Cerro</h3>
+                <div class="locationpro-stars">★★★★☆</div>
+              </article>
+            </div>
+          </div>
+
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--next"
+            data-locationpro-next
+          >
+            &rarr;
+          </button>
+        </section>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="locationpro-cta">
+      <p class="locationpro-cta-text">
+        Visit Pueblito Paisa through our FAROpass
+      </p>
+      <button
+        type="button"
+        class="locationpro-cta-button"
+        (click)="goToFaropass()"
+      >
+        Buy now
+      </button>
+    </section>
+  </section>
+  <!-- /PUEBLITO PAISA -->
+
+  <!-- ================== 2. PARQUE DE EL POBLADO ================== -->
+  <section class="locationpro-page" id="loc-parque-del-poblado">
+    <section class="locationpro-hero">
+      <header class="locationpro-hero-header">
+        <h1 class="locationpro-title">Parque de El Poblado</h1>
+        <p class="locationpro-description">
+          Parque de El Poblado is more than just a tranquil green square; it is
+          the historical epicenter of the neighborhood. This exact location was
+          the site of the first European settlement in the Aburrá Valley in
+          1616, making it the foundational ground of modern Medellín.
+        </p>
+      </header>
+
+      <div class="locationpro-hero-media">
+        <div class="locationpro-map">
+          <iframe
+            class="locationpro-map-frame"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.4037977445932!2d-75.57558323217417!3d6.210353812999538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e44282ba8ea5c95%3A0x3d746f82f871ab1e!2sParque%20de%20El%20Poblado!5e0!3m2!1ses-419!2sco!4v1763614235092!5m2!1ses-419!2sco"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <figure class="locationpro-photo">
+          <img
+            src="Poblado.jpg"
+            alt="View of Parque de El Poblado"
+            class="locationpro-photo-img"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="locationpro-main">
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle">What to do?</h2>
+        <ul class="locationpro-list">
+          <li>Explore the Parque La Presidenta Viewpoint</li>
+          <li>See the sculptures and monuments</li>
+          <li>Enjoy good music and gastronomy</li>
+          <li>Visit Parque Lleras</li>
+          <li>Take photos at the most iconic gardens</li>
+        </ul>
+      </div>
+
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle locationpro-subtitle--center">
+          Partners FAROguides
+        </h2>
+
+        <!-- SLIDER 2 -->
+        <section class="locationpro-slider" data-locationpro-slider>
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--prev"
+            data-locationpro-prev
+          >
+            &larr;
+          </button>
+
+          <div class="locationpro-slider-window">
+            <div class="locationpro-slider-track">
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="El Pilón Guarceño"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">El Pilón Guarceño</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Las Costillas De Pedro"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Las Costillas De Pedro</h3>
+                <div class="locationpro-stars">★★★★☆</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Masaya Rooftop"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Masaya Rooftop</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Bar Donde Chepe"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Bar Donde Chepe</h3>
+                <div class="locationpro-stars">★★★★☆</div>
+              </article>
+            </div>
+          </div>
+
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--next"
+            data-locationpro-next
+          >
+            &rarr;
+          </button>
+        </section>
+      </div>
+    </section>
+
+    <section class="locationpro-cta">
+      <p class="locationpro-cta-text">
+        Visit Parque de El Poblado through our FAROpass
+      </p>
+      <button
+        type="button"
+        class="locationpro-cta-button"
+        (click)="goToFaropass()"
+      >
+        Buy now
+      </button>
+    </section>
+  </section>
+  <!-- /PARQUE POBLADO -->
+
+  <!-- ================== 3. PARQUE BERRÍO ================== -->
+  <section class="locationpro-page" id="loc-parque-berrio">
+    <section class="locationpro-hero">
+      <header class="locationpro-hero-header">
+        <h1 class="locationpro-title">Parque Berrio</h1>
+        <p class="locationpro-description">
+          El Parque Berrío is a central icon of Medellín. Since the 17th
+          century, with the opening of the La Candelaria Temple, it functioned
+          as the main meeting point, market and executive center of the city. It
+          was named in honor of the politician Pedro Justo Berrío at the end of
+          the 19th century.
+        </p>
+      </header>
+
+      <div class="locationpro-hero-media">
+        <div class="locationpro-map">
+          <iframe
+            class="locationpro-map-frame"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.1007622010616!2d-75.56823589999999!3d6.2504520999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4428f8c95aa461%3A0xf5680e5fb8a4b8e8!2sParque%20Berr%C3%ADo!5e0!3m2!1ses-419!2sco!4v1763614821869!5m2!1ses-419!2sco"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <figure class="locationpro-photo">
+          <img
+            src="ParqueBerrio.jpg"
+            alt="View of Parque Berrio"
+            class="locationpro-photo-img"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="locationpro-main">
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle">What to do?</h2>
+        <ul class="locationpro-list">
+          <li>Visit the La Candelaria Temple</li>
+          <li>Enjoy the views from the park</li>
+          <li>Visit the Colteger building</li>
+          <li>Take a walk through Junin Street</li>
+        </ul>
+      </div>
+
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle locationpro-subtitle--center">
+          Partners FAROguides
+        </h2>
+
+        <!-- SLIDER 3 -->
+        <section class="locationpro-slider" data-locationpro-slider>
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--prev"
+            data-locationpro-prev
+          >
+            &larr;
+          </button>
+
+          <div class="locationpro-slider-window">
+            <div class="locationpro-slider-track">
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Faro bar"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Faro bar</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Café Astor"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Café Astor</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Pizza Rusto"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Pizza Rusto</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Librería Librópolis"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Librería Librópolis</h3>
+                <div class="locationpro-stars">★★★★☆</div>
+              </article>
+            </div>
+          </div>
+
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--next"
+            data-locationpro-next
+          >
+            &rarr;
+          </button>
+        </section>
+      </div>
+    </section>
+
+    <section class="locationpro-cta">
+      <p class="locationpro-cta-text">
+        Discover Parque Berrio through our FAROpass
+      </p>
+      <button
+        type="button"
+        class="locationpro-cta-button"
+        (click)="goToFaropass()"
+      >
+        Buy now
+      </button>
+    </section>
+  </section>
+  <!-- /PARQUE BERRÍO -->
+
+  <!-- ================== 4. PLAZA BOTERO ================== -->
+  <section class="locationpro-page" id="loc-plaza-botero">
+    <section class="locationpro-hero">
+      <header class="locationpro-hero-header">
+        <h1 class="locationpro-title">Plaza Botero</h1>
+        <p class="locationpro-description">
+          The Plaza Botero was inaugurated in 2001 as a public space dedicated
+          to the works of the master Fernando Botero. It houses 23 monumental
+          sculptures donated by the artist as a gift to the city.
+        </p>
+      </header>
+
+      <div class="locationpro-hero-media">
+        <div class="locationpro-map">
+          <iframe
+            class="locationpro-map-frame"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4028.440019551267!2d-75.56825849726974!3d6.2504645887233!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4428fecb4dff77%3A0x2e5a7e51ab929892!2sPlaza%20Botero!5e0!3m2!1ses-419!2sco!4v1763615840238!5m2!1ses-419!2sco"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <figure class="locationpro-photo">
+          <img
+            src="Caballo.jpg"
+            alt="View of the Palacio de la Cultura Rafael Uribe Uribe"
+            class="locationpro-photo-img"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="locationpro-main">
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle">What to do?</h2>
+        <ul class="locationpro-list">
+          <li>Admire the Botero Sculptures</li>
+          <li>Visit el Palacio de la Cultura Rafael Uribe Uribe</li>
+          <li>Visit the Hotel Nutibara</li>
+          <li>Visit the Museo de Antioquia</li>
+        </ul>
+      </div>
+
+      <div class="locationpro-column">
+        <h2 class="locationpro-subtitle locationpro-subtitle--center">
+          Partners FAROguides
+        </h2>
+
+        <!-- SLIDER 4 -->
+        <section class="locationpro-slider" data-locationpro-slider>
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--prev"
+            data-locationpro-prev
+          >
+            &larr;
+          </button>
+
+          <div class="locationpro-slider-window">
+            <div class="locationpro-slider-track">
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Palacio de la Cultura Rafael Uribe Uribe"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">
+                  Palacio de la Cultura Rafael Uribe Uribe
+                </h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Hotel Nutibara"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Hotel Nutibara</h3>
+                <div class="locationpro-stars">★★★★☆</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="Museo de Antioquia"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">Museo de Antioquia</h3>
+                <div class="locationpro-stars">★★★★★</div>
+              </article>
+
+              <article class="locationpro-slide">
+                <img
+                  src="logo.png"
+                  alt="El Social Maestro"
+                  class="locationpro-slide-img"
+                />
+                <h3 class="locationpro-slide-name">El Social Maestro</h3>
+                <div class="locationpro-stars">★★★★☆</div>
+              </article>
+            </div>
+          </div>
+
+          <button
+            class="locationpro-slider-arrow locationpro-slider-arrow--next"
+            data-locationpro-next
+          >
+            &rarr;
+          </button>
+        </section>
+      </div>
+    </section>
+
+    <section class="locationpro-cta">
+      <p class="locationpro-cta-text">
+        Explore Plaza Botero through our FAROpass
+      </p>
+      <button
+        type="button"
+        class="locationpro-cta-button"
+        (click)="goToFaropass()"
+      >
+        Buy now
+      </button>
+    </section>
+  </section>
+  <!-- /PLAZA BOTERO -->
+</main>
+
+<app-footer></app-footer>

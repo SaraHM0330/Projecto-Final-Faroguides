@@ -1,0 +1,550 @@
+
+
+
+
+.locationpro-page{
+  background:#0b1027;
+  padding:64px 24px 80px;
+  color:#f5f7ff;
+  font-family:"Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ---- HERO ---- */
+
+.locationpro-hero{
+  max-width:1200px;
+  margin:0 auto 40px;
+}
+
+.locationpro-hero-header{
+  text-align:center;
+  max-width:820px;
+  margin:0 auto 32px;
+}
+
+.locationpro-title{
+  margin:0 0 12px;
+  font-weight:800;
+  font-size:32px;
+  letter-spacing:.03em;
+  color:#3b82ff;
+}
+
+.locationpro-description{
+  margin:0;
+  font-size:14px;
+  line-height:1.6;
+  color:rgba(245,247,255,.82);
+}
+
+/* ---- FILA SUPERIOR: MAPA + IMAGEN ---- */
+
+.locationpro-hero-media{
+  display:grid;
+  grid-template-columns:minmax(260px, 1fr) minmax(320px, 1.1fr);
+  gap:40px;
+  align-items:stretch;
+}
+
+/* MAPA */
+
+.locationpro-map{
+  width:100%;
+}
+
+.locationpro-map-frame{
+  width:100%;
+  aspect-ratio:4/3;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 18px 40px rgba(0,0,0,.35);
+  background:#151a33;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.locationpro-photo{
+  position:relative;
+  width:100%;
+  border-radius:24px;
+  overflow:hidden;
+  background:linear-gradient(135deg,#a5b3c5,#7f8aa0);
+  box-shadow:0 22px 60px rgba(0,0,0,.45);
+}
+
+.locationpro-photo-img{
+  width:100%;
+  height:421px;
+  object-fit:cover;      
+  display:block;
+}
+
+
+
+
+
+/* ---- FILA INFERIOR: LISTA + SLIDER ---- */
+
+.locationpro-main{
+  max-width:1200px;
+  margin:0 auto 48px;
+  display:grid;
+  grid-template-columns:minmax(220px, .75fr) minmax(360px, 1.25fr);
+  gap:72px;
+  align-items:flex-start;
+}
+
+.locationpro-column{
+  width:100%;
+}
+
+/* Subtítulos */
+
+.locationpro-subtitle{
+  margin:0 0 14px;
+  font-size:18px;
+  font-weight:700;
+  color:#3b82ff;
+}
+
+.locationpro-subtitle--center{
+  text-align:center;
+}
+
+/* LISTA DE ACTIVIDADES */
+
+.locationpro-list{
+  list-style:disc;
+  padding-left:20px;
+  margin:0;
+  display:grid;
+  gap:6px;
+}
+
+.locationpro-list li{
+  font-size:14px;
+  color:#ffffff;
+}
+
+/* ---- PARTNERS + SLIDER ---- */
+
+.locationpro-slider{
+  margin-top:12px;
+  display:grid;
+  grid-template-columns:auto 1fr auto;
+  align-items:center;
+  gap:14px;
+}
+
+/* Ventana que recorta el track */
+.locationpro-slider-window{
+  overflow:hidden;
+}
+
+/* Pista que se mueve */
+.locationpro-slider-track{
+  display:flex;
+  gap:20px;
+  transition:transform .35s ease;
+  will-change:transform;
+}
+
+/* Botones flecha */
+
+.locationpro-slider-arrow{
+  width:38px;
+  height:38px;
+  border-radius:999px;
+  border:none;
+  background:#1b2444;
+  color:#f5f7ff;
+  font-size:22px;
+  line-height:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  box-shadow:0 10px 24px rgba(0,0,0,.35);
+}
+
+.locationpro-slider-arrow:hover{
+  background:#3b82ff;
+}
+
+/* Cards de aliados */
+
+.locationpro-slide{
+  min-width:150px;
+  max-width:180px;
+  padding:14px 12px 16px;
+  border-radius:18px;
+  background:#151a33;
+  text-align:center;
+  box-shadow:0 14px 34px rgba(0,0,0,.4);
+}
+
+.locationpro-slide-img{
+  width:72px;
+  height:72px;
+  border-radius:22px;
+  overflow:hidden;
+  margin:0 auto 10px;
+  object-fit:cover;
+  display:block;
+  background:#9da5b4;
+}
+
+.locationpro-slide-name{
+  margin:0 0 4px;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.04em;
+  color:#ffffff;
+}
+
+.locationpro-stars{
+  font-size:12px;
+  color:#f5c84c;
+}
+
+/* ---- CTA FINAL ---- */
+
+.locationpro-cta{
+  max-width:1200px;
+  margin:0 auto;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:14px;
+}
+
+.locationpro-cta-text{
+  margin:0;
+  font-size:16px;
+  font-weight:600;
+  color:#3b82ff;
+}
+
+.locationpro-cta-button{
+  display:inline-block;
+  padding:10px 34px;
+  border-radius:999px;
+  border:none;
+  background:#f5c84c;
+  color:#191b25;
+  font-weight:700;
+  font-size:13px;
+  cursor:pointer;
+  text-decoration:none;
+  box-shadow:0 10px 24px rgba(0,0,0,.4);
+}
+
+.locationpro-cta-button:hover{
+  filter:brightness(1.05);
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width:960px){
+  .locationpro-page{
+    padding:40px 16px 56px;
+  }
+
+  .locationpro-hero-media{
+    grid-template-columns:1fr;
+  }
+
+  .locationpro-main{
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+
+  .locationpro-photo-badge{
+    right:10px;
+    top:10px;
+    transform:none;
+  }
+
+  .locationpro-slider{
+    grid-template-columns:1fr;
+    grid-template-rows:auto auto auto;
+    justify-items:center;
+  }
+
+  .locationpro-slider-window{
+    width:100%;
+  }
+
+  .locationpro-title{
+    font-size:26px;
+  }
+
+  .locationpro-description{
+    font-size:13px;
+  }
+
+  .locationpro-slide{
+    min-width:160px;
+  }
+}
+
+/* =======================
+   BLOQUE: DESTINATIONS (fg-dests)
+   ======================= */
+
+.fg-dests{
+  background:#FFFFFF;
+  color:#191F38;
+  overflow:hidden;
+}
+
+.fg-dests__wrap{
+  max-width:1200px;
+  margin:0 auto;
+  padding:80px 40px;
+  display:grid;
+  grid-template-columns:1.05fr 1fr;
+  align-items:center;
+  gap:60px;
+}
+
+/* --- Texto izquierda --- */
+.fg-dests__content{
+  display:grid;
+  gap:18px;
+}
+
+.fg-dests__title{
+  margin:0;
+  font-family:"Poppins",system-ui,sans-serif;
+  font-weight:800;
+  line-height:1.05;
+  letter-spacing:.5px;
+  font-size:72px;
+  color:#307EFF;
+}
+
+.fg-dests__subtitle{
+  margin:0;
+  max-width:56ch;
+  font-family:"Poppins",system-ui,sans-serif;
+  font-weight:600;
+  line-height:1.55;
+  color:rgba(25,31,56,.85);
+}
+
+/* --- Media derecha --- */
+.fg-dests__media{
+  position:relative;
+  display:flex;
+  justify-content:flex-end;
+  align-items:flex-start;
+  transform: translateX(max(0px, calc((100vw - 1200px)/2)));
+}
+
+/* Marco de imagen rectangular horizontal */
+.fg-dests__frame{
+  width:min(620px, 48vw);
+  aspect-ratio:4 / 3;
+  border-radius:32px;
+  overflow:hidden;
+  background:#aeb8c4;
+  box-shadow:0 12px 32px rgba(0,0,0,.15);
+}
+
+.fg-dests__img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .fg-dests__wrap{
+    grid-template-columns:1fr;
+    padding:60px 24px;
+    gap:32px;
+  }
+
+  .fg-dests__content{
+    justify-items:center;
+    text-align:center;
+  }
+
+  .fg-dests__title{
+    font-size:56px;
+  }
+
+  .fg-dests__media{
+    transform:none;
+    justify-content:center;
+  }
+
+  .fg-dests__frame{
+    width:min(480px, 80vw);
+    aspect-ratio:4 / 3;
+    border-radius:28px;
+  }
+}
+
+@media (max-width:560px){
+  .fg-dests__wrap{
+    padding:36px 18px 48px;
+  }
+
+  .fg-dests__title{
+    font-size:40px;
+  }
+
+  .fg-dests__subtitle{
+    font-size:15px;
+  }
+
+  .fg-dests__frame{
+    width:92vw;
+    border-radius:22px;
+    aspect-ratio:4 / 3;
+  }
+}
+
+/* ===== LOCATION DETAIL SECTION (aislada completamente) ===== */
+.fg-location{
+  background:#191F38;
+  color:#fff;
+  padding:80px 40px;
+  font-family:"Poppins",system-ui,sans-serif;
+}
+
+.fg-location__wrap{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  flex-direction:column;
+  gap:40px;
+  text-align:center;
+}
+
+/* ----- Header ----- */
+.fg-location__title{
+  color:#307EFF;
+  font-size:44px;
+  font-weight:800;
+  margin:0;
+}
+
+.fg-location__desc{
+  max-width:720px;
+  margin:10px auto 0;
+  line-height:1.6;
+  color:rgba(240,240,240,.75);
+  font-weight:400;
+}
+
+/* ----- Grid principal ----- */
+.fg-location__grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:flex-start;
+}
+
+.fg-location__mapbox{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+}
+
+.fg-location__map{
+  width:100%;
+  height:260px;
+  border:0;
+  border-radius:8px;
+  box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+
+/* Botón */
+.fg-location__cta{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  background:#F7CE52;
+  color:#191F38;
+  font:700 15px "Poppins",system-ui,sans-serif;
+  padding:10px 26px;
+  border-radius:999px;
+  text-decoration:none;
+  box-shadow:0 8px 18px rgba(247,206,82,.3);
+  transition:all .2s ease;
+}
+.fg-location__cta:hover{
+  background:#398006;
+  color:#fff;
+  transform:translateY(-2px);
+}
+
+/* ----- Partners ----- */
+.fg-location__partners{
+  text-align:center;
+}
+
+.fg-location__partners-title{
+  color:#307EFF;
+  font-size:20px;
+  font-weight:700;
+  margin-bottom:24px;
+}
+
+.fg-location__partners-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(120px,1fr));
+  justify-items:center;
+  gap:28px;
+}
+
+.fg-location__partner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+}
+
+.fg-location__partner-img{
+  width:64px;
+  height:64px;
+  border-radius:10px;
+  object-fit:cover;
+  box-shadow:0 6px 16px rgba(0,0,0,.25);
+}
+
+.fg-location__partner-name{
+  font-weight:600;
+  font-size:13px;
+  color:#fff;
+  margin:0;
+}
+
+.fg-location__stars{
+  color:#F7CE52;
+  font-size:16px;
+  letter-spacing:2px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .fg-location__grid{
+    grid-template-columns:1fr;
+    gap:40px;
+  }
+}
+
+@media (max-width:560px){
+  .fg-location{
+    padding:60px 20px;
+  }
+  .fg-location__title{ font-size:36px; }
+  .fg-location__desc{ font-size:15px; }
+}
